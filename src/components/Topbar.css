@@ -1,0 +1,97 @@
+/* ================= TOPBAR ================= */
+.topbar {
+  background: #fdfdfd;
+  font-size: 14px;
+  padding: 10px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  border-bottom: 1px solid #e0e0e0;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.topbar .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 10px;
+}
+
+.topbar .left,
+.topbar .right {
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap; /* items wrap cleanly */
+}
+
+.topbar .right a {
+  text-decoration: none;
+  color: #d32f2f;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.topbar .right a:hover {
+  color: #b71c1c;
+  text-decoration: underline;
+}
+
+.topbar .left span,
+.topbar .right span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+
+/* ================= TABLET RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .topbar .container {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .topbar .left,
+  .topbar .right {
+    justify-content: center;
+  }
+}
+
+
+/* ================= SMALL MOBILE ================= */
+@media (max-width: 480px) {
+  .topbar {
+    font-size: 13px;
+    padding: 8px 0;
+  }
+
+  .topbar .container {
+    padding: 0 10px;
+  }
+
+  .topbar .left,
+  .topbar .right {
+    gap: 8px;
+  }
+}
+
+
+/* ================= EXTRA SMALL MOBILE (320px) ================= */
+@media (max-width: 360px) {
+  .topbar .left span,
+  .topbar .right span {
+    flex-direction: column; 
+    gap: 3px;
+  }
+
+  .topbar .right a {
+    font-size: 12.5px;
+  }
+}

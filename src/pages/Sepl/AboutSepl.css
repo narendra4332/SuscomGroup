@@ -1,0 +1,118 @@
+.about-section {
+  background: linear-gradient(to bottom right, #fff, #f8f8f8);
+  padding: 80px 5%;
+  color: #111;
+}
+
+.about-container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.who-we-are {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.who-we-are h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.who-we-are h2::after {
+  content: "";
+  width: 60px;
+  height: 4px;
+  background-color: #e80000;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+.who-we-are p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.about-icon {
+  font-size: 2.5rem;
+  color: #e80000;
+  margin-top: 30px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+.about-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.about-card h3 {
+  font-size: 1.5rem;
+  color: #111;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.about-card h3::before {
+  content: "";
+  position: absolute;
+  width: 30px;
+  height: 3px;
+  background: #e80000;
+  bottom: -6px;
+  left: 0;
+  border-radius: 2px;
+}
+
+.about-card ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.about-card ul li {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #555;
+  position: relative;
+  padding-left: 22px;
+}
+
+.about-card ul li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: #e80000;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .who-we-are h2 {
+    font-size: 2rem;
+  }
+
+  .about-card {
+    padding: 25px;
+  }
+}

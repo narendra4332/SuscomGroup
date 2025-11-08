@@ -1,0 +1,243 @@
+/* =================== GENERAL =================== */
+.header {
+  width: 100%;
+  padding: 18px 0;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.home-header {
+  position: absolute;
+  top: 30;
+  left: 0;
+  background: transparent;
+  color: #fff;
+}
+
+.inner-header {
+  background: #0a1a2f;
+  /* background: linear-gradient(135deg, #243b55, #16293c); */
+  color: #fff;
+  position: fixed;
+  top: 0;
+}
+
+/* =================== CONTAINER =================== */
+.header-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* =================== BRAND =================== */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: rotate(10deg) scale(1.05);
+}
+
+.brand-name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* =================== NAVIGATION =================== */
+.nav {
+  display: flex;
+  align-items: center;
+}
+
+.menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  /* align-items: center; */
+}
+
+.menu li a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: inherit;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.menu li a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: currentColor;
+  transition: width 0.3s ease;
+}
+
+.menu li a:hover::after {
+  width: 100%;
+}
+
+/* =================== CTA BUTTON =================== */
+.cta-btn {
+  background: linear-gradient(135deg, #ff3c3c, #d50000);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(255, 0, 0, 0.3);
+}
+
+/* =================== DROPDOWN =================== */
+.dropdown {
+  position: relative;
+  cursor: pointer;
+}
+
+.dropdown-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 120%;
+  left: 0;
+  background: rgba(255, 255, 255, 0.95);
+  color: #111;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  min-width: 260px;
+  list-style: none;
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.dropdown-menu li a {
+  padding: 10px 16px;
+  color: #111;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.dropdown-menu li a:hover {
+  background: #f3f3f3;
+}
+
+.dropdown.show .dropdown-menu {
+  display: flex;
+}
+
+/* =================== HAMBURGER =================== */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  background-color: #f3f3f3;
+  width: 30px;
+  height: 25px;
+  justify-content: center;
+}
+
+.hamburger span {
+  height: 3px;
+  width: 100%;
+  background: #fff;
+  /* border: #0a1a2f; */
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translateY(8px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translateY(-8px);
+}
+
+/* =================== RESPONSIVE =================== */
+@media (max-width: 900px) {
+  .menu {
+    display: none;
+    position: absolute;
+    top: 80px;
+    right: 0;
+    left: 0;
+    flex-direction: column;
+    gap: 20px;
+    background: rgba(10, 25, 47, 0.97);
+    padding: 20px;
+    border-radius: 10px;
+    backdrop-filter: blur(6px);
+    animation: slideDown 0.3s ease forwards;
+  }
+
+  @keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .menu.open {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .cta-btn {
+    display: none;
+  }
+
+  .dropdown-menu {
+    position: static;
+    background: transparent;
+    box-shadow: none;
+    color: white;
+  }
+
+  .dropdown-menu li a {
+    color: white;
+    padding-left: 20px;
+  }
+
+  .dropdown-menu li a:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+}

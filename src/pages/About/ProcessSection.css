@@ -1,0 +1,86 @@
+.process-section {
+  padding: 100px 10%;
+  color: #333;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.process-section h2 {
+  font-size: 2.8rem;
+  margin-bottom: 60px;
+  color: #d32f2f;
+  position: relative;
+  display: inline-block;
+}
+
+.process-section h2::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 4px;
+  background: #d32f2f;
+  margin: 10px auto 0;
+  border-radius: 4px;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.process-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.process-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.process-number {
+  font-size: 3rem;
+  font-weight: 700;
+  color: rgba(211, 47, 47, 0.15);
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 0;
+}
+
+.process-card h3 {
+  font-size: 1.4rem;
+  color: #d32f2f;
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.process-card p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #555;
+  position: relative;
+  z-index: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .process-section {
+    padding: 70px 5%;
+  }
+
+  .process-card {
+    padding: 25px 20px;
+  }
+
+  .process-number {
+    font-size: 2.5rem;
+  }
+}

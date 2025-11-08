@@ -1,0 +1,136 @@
+import "./Footer.css";
+import { FaInstagram, FaFacebookF, FaTwitter, FaLinkedinIn } from 'react-icons/fa';
+
+function Footer() {
+  const quickLinks = [
+    "Home",
+    "About Us",
+    "Suscom Electromechnical Pvt. Ltd.",
+    "Suscom Energy Solutions",
+    "Suscom Agro Foods Processing Unit",
+    "Suscom Information Technology",
+    "Sidesh Info-Tech System",
+    "Susmech Enterprise",
+    "Suscom Academy",
+    "Suscom Foundation",
+    "Suscom Infrastructure",
+    "Contact Us",
+  ];
+
+  const industries = [
+    "Industrial Automation",
+    "Factory Automation",
+    "Servo Cables & Wires",
+    "FMCG Manufacturing",
+    "Information Technology",
+    "Education",
+    "Energy System",
+    "Import & Export",
+    "Real Estate & Infrastructure",
+    "Electrical & Electronic System",
+    "Robotic Applications",
+    "Security Management & Devices",
+  ];
+
+  return (
+    <footer className="footer" role="contentinfo">
+      <div className="container">
+        {/* Column 1 - About */}
+        <div>
+          <h4>Suscom Group</h4>
+          <p>
+            Suscom Group is committed to excellence across diverse industries —
+            from technology to manufacturing. Empowering progress with
+            innovation and trust.
+          </p>
+          <p className="copyright">©2025 Suscom Group</p>
+        </div>
+
+        {/* Column 2 - Quick Links */}
+        <div>
+          <h4>Quick Links</h4>
+          <ul className="footer-list">
+            {quickLinks.map((item, index) => (
+              <li key={index}>
+                <a href="#" className="footer-link">
+                  {item}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Column 3 - Industries */}
+        <div>
+          <h4>Industries</h4>
+          <ul className="footer-list">
+            {industries.map((item, index) => (
+              <li key={index}>
+                <a href="#" className="footer-link">
+                  {item}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Column 4 - Contact */}
+        <div>
+          <h4>Get in touch</h4>
+          <p>123 Industrial Park, Mumbai</p>
+          <p>Phone: +91-XXXXXXXXXX</p>
+          <div className="social">
+            <a
+        href="https://www.instagram.com/yourusername"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <FaInstagram />
+      </a>
+      <a
+        href="https://www.facebook.com/yourusername"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <FaFacebookF />
+      </a>
+      <a
+        href="https://twitter.com/yourusername"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <FaTwitter />
+      </a>
+      <a
+        href="https://www.linkedin.com/in/yourusername"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <FaLinkedinIn />
+      </a>
+          </div>
+
+          <form
+            onSubmit={(e) => {
+              e.preventDefault();
+              const email = e.target.email.value;
+              alert(`Thank you! ${email} has been subscribed (demo).`);
+              e.target.reset();
+            }}
+            className="subscribe-form"
+          >
+            <input
+              type="email"
+              name="email"
+              placeholder="Your email"
+              required
+            />
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </footer>
+  );
+}
+
+export default Footer;

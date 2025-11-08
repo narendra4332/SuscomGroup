@@ -1,0 +1,186 @@
+/* Section Container */
+.industries-section {
+  padding: 40px 80px;
+  text-align: start;
+  font-family: 'Segoe UI', sans-serif;
+  border-radius: 20px 20px 0 0;
+  background: #f4f3f9;
+   background: url(./Images/36.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Heading */
+.center-heading h3 {
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  display: inline-block;
+  color: #fff;
+}
+
+.center-para {
+  font-size: 18px;
+  max-width: 700px;
+  line-height: 1.6;
+  padding-bottom: 20px;
+  color: #fff;
+}
+
+/* Cards Grid */
+.box-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+/* Card */
+.box-card {
+  width: 95%;
+  height: 300px;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  background: #000;
+}
+
+.box-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 18px 35px rgba(0,0,0,0.2);
+}
+
+/* Card Image */
+.box-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.box-card:hover img {
+  transform: scale(1.1);
+}
+
+/* Overlay (Bottom Gradient) */
+.box-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(0,0,0,0.85), rgba(0,0,0,0.1));
+  color: #fff;
+  z-index: 2;
+}
+
+/* Title */
+.industry-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Description */
+.industry-desc {
+  font-size: 15px;
+  line-height: 1.4;
+  margin-bottom: 12px;
+  color: #eaeaea;
+}
+
+/* Read More Link */
+.read-more {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #fff;
+  opacity: 0.9;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.read-more::after {
+  content: "→";
+  font-size: 15px;
+  transition: transform 0.3s ease;
+}
+
+.read-more:hover {
+  opacity: 1;
+}
+
+.read-more:hover::after {
+  transform: translateX(4px);
+}
+
+/* Scroll Animations */
+.slide-left {
+  transform: translateX(-50px);
+  opacity: 0;
+  transition: all 0.7s ease-out;
+}
+
+.slide-right {
+  transform: translateX(50px);
+  opacity: 0;
+  transition: all 0.7s ease-out;
+}
+
+.box-card.animate {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .center-heading h3 {
+    font-size: 32px;
+  }
+
+  .center-para {
+    font-size: 16px;
+  }
+
+  .box-card {
+    height: 360px;
+  }
+}
+
+@media (max-width: 600px) {
+  .industries-section {
+    padding: 20px;
+  }
+
+  .center-heading h3 {
+    font-size: 26px;
+  }
+
+  .center-para {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .box-card {
+    height: 280px;
+  }
+
+  .industry-title {
+    font-size: 18px;
+  }
+
+  .industry-desc {
+    font-size: 13px;
+  }
+
+  .read-more {
+    font-size: 13px;
+  }
+}

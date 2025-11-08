@@ -1,0 +1,42 @@
+.foundation-coming {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ffffff, #f5f5f5, #ededed);
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+.coming-box h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.coming-box h2 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #e50914;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+  animation: glow 1.5s infinite alternate;
+}
+
+.coming-box p {
+  font-size: 1rem;
+  color: #555;
+  margin-top: 5px;
+}
+
+/* Glow Animation */
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px #e50914;
+  }
+  to {
+    text-shadow: 0 0 18px #ff3b42;
+  }
+}
