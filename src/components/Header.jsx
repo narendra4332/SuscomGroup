@@ -57,7 +57,7 @@ function Header() {
           </ul>
         </nav>
 
-        <button className="cta-btn">Request Quote</button>
+        <Link to='/contact'><button className="cta-btn">Request Quote</button></Link>
       </div>
     </header>
   );

@@ -1,44 +1,39 @@
-import React from "react";
-import "./AboutSits.css";
+import AboutSection from "../../components/AboutSection";
 
 const AboutSits = () => {
-  const services = [
-    "Software Development",
-    "Website Development",
-    "Mobile App Development",
-    "IT Support & Maintenance",
-  ];
-
-  const technologies = ["React", "Node.js", "Python", "MySQL"];
-
-  const workflow = ["Plan", "Design", "Develop", "Deliver"];
-
   return (
-    <section className="sits-about">
-      <div className="title-box">
-        <h2>Sidesh Info-Tech System (SITS)</h2>
-        <p>We provide simple, reliable and smart IT solutions.</p>
-      </div>
-
-      <div className="sits-grid">
-
-        <div className="info-card">
-          <h3>Services</h3>
-          <ul>{services.map((item, i) => <li key={i}>{item}</li>)}</ul>
-        </div>
-
-        <div className="info-card">
-          <h3>Technologies</h3>
-          <ul>{technologies.map((item, i) => <li key={i}>{item}</li>)}</ul>
-        </div>
-
-        <div className="info-card">
-          <h3>Workflow</h3>
-          <ul>{workflow.map((item, i) => <li key={i}>{item}</li>)}</ul>
-        </div>
-
-      </div>
-    </section>
+    <AboutSection
+      title="Sidesh Info-Tech System (SITS)"
+      description={
+        <p>
+          We provide simple, reliable and smart IT solutions designed to meet
+          modern business needs. At{" "}
+          <strong>Sidesh Info-Tech System (SITS)</strong>, our goal is to
+          deliver efficient technology services that help businesses grow,
+          automate and stay secure in a fast-changing digital world.
+        </p>
+      }
+      icon="fas fa-code-branch"
+      cards={[
+        {
+          heading: "Services",
+          items: [
+            "Software Development",
+            "Website Development",
+            "Mobile App Development",
+            "IT Support & Maintenance",
+          ],
+        },
+        {
+          heading: "Technologies",
+          items: ["React", "Node.js", "Python", "MySQL"],
+        },
+        {
+          heading: "Workflow",
+          items: ["Plan", "Design", "Develop", "Deliver"],
+        },
+      ]}
+    />
   );
 };
 

@@ -6,7 +6,7 @@ const HeroSit = () => {
      <>
      <HeroSection
         title="SUSCOM INFORMATION TECHNOLOGY"
-        link="/contact"
+        link="https://suscominfotech.in/"
       />
     </>
   );

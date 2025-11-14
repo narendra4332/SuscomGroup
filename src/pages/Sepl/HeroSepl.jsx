@@ -6,7 +6,7 @@ const HeroSepl = () => {
  <>
       <HeroSection
         title="SUSCOM Electromechnical Pvt. Ltd."
-        link="/contact"
+        link="https://suscom.in/home"
       />
     
     </>

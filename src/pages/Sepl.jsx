@@ -1,13 +1,15 @@
 import React from 'react'
 import HeroSepl from './Sepl/HeroSepl'
 import AboutSepl from './Sepl/AboutSepl'
-import CertificatesAndProducts from './Sepl/CertificatesAndProducts'
+import Certificates from './Sepl/Certificates'
+import ProductSepl from './Sepl/ProductSepl'
 const Sepl = () => {
   return (
     <div>
         <HeroSepl/>
         <AboutSepl/>
-        <CertificatesAndProducts/>
+        <Certificates/>
+        <ProductSepl/>
      
     </div>
   )

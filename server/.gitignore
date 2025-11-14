@@ -1,0 +1,13 @@
+# Ignore environment and secret files
+server/.env
+server/google-service-account.json
+
+# Ignore node_modules folders
+server/node_modules/
+client/node_modules/
+
+# Optional: logs and cache
+*.log
+.DS_Store
+
+submissions.csv

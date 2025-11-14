@@ -13,9 +13,9 @@ import {
 import "./CompanyCard.css";
 
 const companies = [
-  { icon: FaBatteryHalf, title: "SUSCOM ELECTROMECHNICAL PVT. LTD." },
-  { icon: FaSolarPanel, title: "SUSCOM ENERGY SOLUTIONS" },
-  { icon: FaLeaf, title: "SUSCOM AGRO FOODS PROCESSING UNIT" },
+  { icon: FaBatteryHalf, title: "SUSCOM ELECTROMECHNICAL PVT. LTD."},
+  { icon: FaSolarPanel, title: "SUSCOM ENERGY SOLUTIONS"},
+  { icon: FaLeaf, title: "SUSCOM AGRO FOODS PROCESSING UNIT"},
   { icon: FaServer, title: "SUSCOM INFORMATION TECHNOLOGY" },
   { icon: FaIndustry, title: "SIDESH INFO-TECH SYSTEM" },
   { icon: FaTools, title: "SUSMECH ENTERPRISE" },

@@ -6,7 +6,7 @@ const HeroSes = () => {
     <>
      <HeroSection
         title="SUSCOM ENERGY SOLUTIONS"
-        link="/contact"
+        link="https://suscomenergy.com/"
       />
     </>
   );

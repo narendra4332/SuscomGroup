@@ -25,11 +25,11 @@ function Hero() {
         </p>
 
         <div className="buttons">
-          <a href="#contact" className="btn btn-primary">
+          <a href="\Contact" className="btn btn-primary">
             Get in Touch
           </a>
-          <a href="#services" className="btn btn-outline">
-            Our Services
+          <a href="\About" className="btn btn-outline">
+            Learm More
           </a>
         </div>
       </div>

@@ -1,5 +1,4 @@
 import "./ContactCTA.css";
-
 function ContactCTA() {
   return (
     <div className="main-cta">
@@ -10,8 +9,8 @@ function ContactCTA() {
           <p>Contact us for a free consultation and quote.</p>
         </div>
         <div className="cta-buttons">
-          <a href="mailto:contact@suscom.example" className="btn btn-primary">Email Us</a>
-          <a href="#" className="btn btn-outline">Request Call</a>
+          <a href="mailto:suscomgroup.sits2018@gmail.com?subject=Inquiry&body=Hello" className="btn btn-primary">Email Us</a>
+          <a href="/contact" className="btn btn-outline">Request Call</a>
         </div>
       </div>
     </section>

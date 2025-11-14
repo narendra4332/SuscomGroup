@@ -1,5 +1,5 @@
 import React from "react";
-// import "./AboutFoundation.css";
+import "./AboutFoundation.css";
 
 const AboutFoundation = () => {
   return (

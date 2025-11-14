@@ -6,7 +6,7 @@ const HeroSuscomAgro = () => {
    <>
      <HeroSection
         title="SUSCM AGRO FOODS PROCESING UNIT"
-        link="/contact"
+        link="https://suscomagro.in/"
       />
     </>
   );

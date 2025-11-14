@@ -1,3 +1,5 @@
+/* Improved Responsive Header CSS */
+
 /* =================== GENERAL =================== */
 .header {
   width: 100%;
@@ -12,20 +14,22 @@
   left: 0;
   background: transparent;
   color: #fff;
+  width: 100%;
 }
 
 .inner-header {
   background: #0a1a2f;
-  /* background: linear-gradient(135deg, #243b55, #16293c); */
+  background: #16293c; /* Dark blue background */
   color: #fff;
   position: fixed;
   top: 0;
+  width: 100%;
 }
 
 /* =================== CONTAINER =================== */
 .header-container {
   width: 90%;
-  max-width: 1200px;
+  max-width: 1300px;
   margin: 0 auto;
   display: flex;
   justify-content: space-between;
@@ -69,7 +73,6 @@
   display: flex;
   gap: 30px;
   list-style: none;
-  /* align-items: center; */
 }
 
 .menu li a {
@@ -141,6 +144,7 @@
   display: none;
   flex-direction: column;
   overflow: hidden;
+  z-index: 500;
 }
 
 .dropdown-menu li a {
@@ -166,9 +170,8 @@
   background: none;
   border: none;
   cursor: pointer;
-  background-color: #f3f3f3;
-  width: 30px;
-  height: 25px;
+  width: 32px;
+  height: 26px;
   justify-content: center;
 }
 
@@ -176,7 +179,6 @@
   height: 3px;
   width: 100%;
   background: #fff;
-  /* border: #0a1a2f; */
   border-radius: 2px;
   transition: all 0.3s ease;
 }
@@ -192,6 +194,16 @@
 }
 
 /* =================== RESPONSIVE =================== */
+@media (max-width: 1024px) {
+  .menu {
+    gap: 20px;
+  }
+
+  .brand-name {
+    font-size: 1.15rem;
+  }
+}
+
 @media (max-width: 900px) {
   .menu {
     display: none;
@@ -202,8 +214,8 @@
     flex-direction: column;
     gap: 20px;
     background: rgba(10, 25, 47, 0.97);
-    padding: 20px;
-    border-radius: 10px;
+    padding: 25px;
+    border-radius: 12px;
     backdrop-filter: blur(6px);
     animation: slideDown 0.3s ease forwards;
   }
@@ -239,5 +251,24 @@
 
   .dropdown-menu li a:hover {
     background: rgba(255, 255, 255, 0.1);
+  }
+}
+
+@media (max-width: 600px) {
+  .logo {
+    width: 50px;
+    height: 50px;
+  }
+
+  .brand-name {
+    font-size: 1.1rem;
+  }
+
+  .menu {
+    padding: 18px;
+  }
+
+  .dropdown-menu li a {
+    padding-left: 15px;
   }
 }

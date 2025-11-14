@@ -6,7 +6,7 @@ const HeroSection = ({ title, link }) => {
   return (
     <section
       className="hero-sepl"
-      style={{ backgroundImage: `url(${DefaultImage})` }}
+      // style={{ backgroundImage: `url(${DefaultImage})` }}
     >
       <div className="hero-overlay"></div>
       <div className="hero-content">
@@ -14,8 +14,13 @@ const HeroSection = ({ title, link }) => {
         <div className="hero-line"></div>
         <h1 className="hero-title">{title}</h1>
         <div className="hero-buttons">
-          <a href={link} className="btn-hero">
-            Explore Our Expertise →
+          <a
+            className="btn-hero"
+            href={link}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Visit Our Website →
           </a>
         </div>
       </div>

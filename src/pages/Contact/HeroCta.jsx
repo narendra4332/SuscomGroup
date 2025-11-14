@@ -15,19 +15,19 @@ const ContactUs = () => {
           <div className="card">
             <Mail size={40} className="icon" />
             <h3>Email</h3>
-            <p>info@suscomgroup.com</p>
+            <p>ceo@suscomenergy.in​</p>
           </div>
 
           <div className="card">
             <Phone size={40} className="icon" />
             <h3>Phone</h3>
-            <p>+91 98765 43210</p>
+            <p>+91 7697451009</p>
           </div>
 
           <div className="card">
             <MapPin size={40} className="icon" />
             <h3>Address</h3>
-            <p>123 Business Street, Mumbai, India</p>
+            <p>122-A,B Near D-Mart, Sagar High Street,Ayodhya Bypass Road,Bhopal (M.P.)</p>
           </div>
         </div>
       </div>

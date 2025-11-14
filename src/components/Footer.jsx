@@ -77,8 +77,9 @@ function Footer() {
         {/* Column 4 - Contact */}
         <div>
           <h4>Get in touch</h4>
-          <p>123 Industrial Park, Mumbai</p>
-          <p>Phone: +91-XXXXXXXXXX</p>
+          <p>Registered Office: 122-A,B Near D-Mart, Sagar High Street,Ayodhya Bypass Road,Bhopal,462041</p>
+          <p>Regional office: MSB-II201, Near Chimney, New Siyaganj, Indore (M.P.)</p>
+          <p>Phone: +91 8087659549</p>
           <div className="social">
             <a
         href="https://www.instagram.com/yourusername"
@@ -110,7 +111,7 @@ function Footer() {
       </a>
           </div>
 
-          <form
+          {/* <form
             onSubmit={(e) => {
               e.preventDefault();
               const email = e.target.email.value;
@@ -126,7 +127,7 @@ function Footer() {
               required
             />
             <button type="submit">Subscribe</button>
-          </form>
+          </form> */}
         </div>
       </div>
     </footer>
