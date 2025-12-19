@@ -1,15 +1,17 @@
-import React from 'react'
-import HeroSection from '../../components/HeroSection';
+import React from "react";
+import HeroSection from "../../components/HeroSection";
 
 const HeroSuscomAgro = () => {
   return (
-   <>
-     <HeroSection
-        title="SUSCM AGRO FOODS PROCESING UNIT"
+    <>
+      {/* ================= PAGE CONTENT ================= */}
+      <HeroSection
+        title="SUSCOM Agro Foods Processing Unit"
+        subtitle="Agro • Food Processing • FMCG Solutions"
         link="https://suscomagro.in/"
       />
     </>
   );
 };
 
-export default HeroSuscomAgro
+export default HeroSuscomAgro;

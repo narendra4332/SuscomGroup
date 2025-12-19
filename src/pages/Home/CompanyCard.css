@@ -28,7 +28,7 @@ html, body {
   height: 220px;
   border-radius: 50%;
   background: #16293c;
-  color: #fff;
+  color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -37,7 +37,7 @@ html, body {
   padding: 15px;
   box-shadow: 0 8px 20px rgba(0,0,0,0.15);
   z-index: 2;
-  border: 5px solid #fff;
+  border: 5px solid #ffffff;
 }
 .center-circle h3 {
   width: 200px;
@@ -64,12 +64,13 @@ html, body {
   width: 200px;
   height: 200px;
   border-radius: 50%;
-  background: rgb(254, 255, 232);
+  background: #ffffff;
   display: flex;
   justify-content: center;
   align-items: center;
   box-shadow: 0 6px 16px rgba(0,0,0,0.1);
   text-align: center;
+  cursor: pointer;
 }
 
 .company-card-containt {
@@ -284,8 +285,8 @@ html, body {
   }
 
   .company-card {
-    width: 80px;
-    height: 80px;
+    width: 85px;
+    height: 85px;
     padding: 5px;
   }
 

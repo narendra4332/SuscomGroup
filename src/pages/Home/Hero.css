@@ -28,6 +28,7 @@
 
 .hero h2 {
   font-size: 42px;
+  max-width: 70%;
   font-weight: bold;
   margin-bottom: 15px;
   line-height: 1.2;

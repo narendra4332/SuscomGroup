@@ -3,6 +3,7 @@ import HeroSection from "./HeroSection";
 import InfoSection from "./InfoSection";
 import WorkSection from "./WorkSection";
 import ProcessSection from "./ProcessSection";
+
 const AboutUs = () => {
   const scrollToSection = (id) => {
     const section = document.getElementById(id);
@@ -13,33 +14,45 @@ const AboutUs = () => {
 
   return (
     <>
+
+      {/* ================= PAGE CONTENT ================= */}
+
+      {/* HERO SECTION (should contain ONE H1 internally) */}
       <HeroSection scrollToSection={scrollToSection} />
+
+      {/* WHO WE ARE */}
       <InfoSection
         id="who"
         title="Who We Are"
         items={[
-          "Suscom Group is a dynamic, forward-thinking, and diversified organization with a strong presence across key industries.",
-          "We operate in industrial automation, factory automation, electrical wires & cables, global import/export, IT services, education & training, and FMCG.",
-          "Combining expertise, innovation, and technology, we create lasting value for clients worldwide.",
-          "Our founder, Mr. Bhartendu Bhushan, has led the organization since 2015 with clarity, vision, and dedication.",
-          "Under his leadership, Suscom Group expanded into Real Estate and Social Welfare Projects.",
-          "We are proud contributors to India’s growth — driving innovation, skill development, and sustainable progress."
+          "SUSCOM Group is a diversified and forward-thinking Indian organization with a strong presence across multiple industries.",
+          "We operate in engineering solutions, industrial and factory automation, IT services, education & training, FMCG, and global trade.",
+          "Our approach combines innovation, technology, and domain expertise to deliver long-term value to our partners.",
+          "Founded and led by Mr. Bhartendu Bhushan since 2015, the group has grown with clarity, discipline, and vision.",
+          "Under his leadership, SUSCOM expanded into real estate development and social welfare initiatives.",
+          "We are proud contributors to India’s progress, focusing on sustainable growth and skill development."
         ]}
       />
+
+      {/* VISION */}
       <InfoSection
         id="vision"
         title="Our Vision"
         alt
         items={[
-          "To promote Gau Seva (गौ सेवा) as part of our spiritual and cultural responsibility.",
-          "Provide education to 150 orphaned and underprivileged students, building a brighter future.",
-          "Support 50 elderly individuals with shelter and food through ashrams and old-age homes.",
-          "Plant 300 trees to foster sustainability and environmental balance.",
-          "Establish 10 registered offices across Indian states including MP, Gujarat, Haryana, Maharashtra, UP, and more.",
-          "Become a leading Indian Multinational Corporation (MNC) by 2035, rooted in service and innovation."
+          "To serve society through Gau Seva (गौ सेवा) as part of our cultural and spiritual responsibility.",
+          "Provide quality education to underprivileged and orphaned children to empower future generations.",
+          "Support elderly citizens through shelter, food, and care initiatives.",
+          "Promote environmental sustainability by plantation and green initiatives.",
+          "Expand our operational presence across major Indian states.",
+          "Establish SUSCOM Group as a respected Indian multinational organization by 2035."
         ]}
       />
+
+      {/* WHAT WE DO */}
       <WorkSection />
+
+      {/* HOW WE WORK */}
       <ProcessSection />
     </>
   );

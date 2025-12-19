@@ -6,7 +6,7 @@ const HeroSits = () => {
   <>
      <HeroSection
         title="SIDESH INFO-TECH SYSTEM"
-        link="/contact"
+        link={false}
       />
     </>
   );

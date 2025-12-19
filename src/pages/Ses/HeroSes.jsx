@@ -4,8 +4,10 @@ import HeroSection from "../../components/HeroSection";
 const HeroSes = () => {
   return (
     <>
-     <HeroSection
-        title="SUSCOM ENERGY SOLUTIONS"
+      {/* ================= PAGE CONTENT ================= */}
+      <HeroSection
+        title="SUSCOM Energy Solutions"
+        subtitle="Renewable & Sustainable Energy Services"
         link="https://suscomenergy.com/"
       />
     </>

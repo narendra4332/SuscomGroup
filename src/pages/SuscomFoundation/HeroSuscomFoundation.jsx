@@ -6,7 +6,7 @@ const HeroSuscomFoundation = () => {
    <>
      <HeroSection
         title="SUSCOM FOUNDATION"
-        link="/contact"
+        link={false}
       />
     </>
   );

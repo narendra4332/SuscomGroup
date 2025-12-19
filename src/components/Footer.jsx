@@ -82,28 +82,28 @@ function Footer() {
           <p>Phone: +91 8087659549</p>
           <div className="social">
             <a
-        href="https://www.instagram.com/yourusername"
+        href="https://www.instagram.com/sucomgroup/?hl=en"
         target="_blank"
         rel="noopener noreferrer"
       >
         <FaInstagram />
       </a>
       <a
-        href="https://www.facebook.com/yourusername"
+        href="https://www.facebook.com/profile.php?id=61579779515977"
         target="_blank"
         rel="noopener noreferrer"
       >
         <FaFacebookF />
       </a>
       <a
-        href="https://twitter.com/yourusername"
+        href="https://x.com/SuscomGroup"
         target="_blank"
         rel="noopener noreferrer"
       >
         <FaTwitter />
       </a>
       <a
-        href="https://www.linkedin.com/in/yourusername"
+        href="https://www.linkedin.com/in/suscomgroup-sits-7a96a7382/"
         target="_blank"
         rel="noopener noreferrer"
       >

@@ -20,7 +20,7 @@ const HeroSection = ({ title, link }) => {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Visit Our Website →
+            {link ?"Visit Our Website →":"Coming Soon"}
           </a>
         </div>
       </div>
@@ -29,3 +29,4 @@ const HeroSection = ({ title, link }) => {
 };
 
 export default HeroSection;
+

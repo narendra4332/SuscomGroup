@@ -3,10 +3,12 @@ import HeroSection from "../../components/HeroSection";
 
 const HeroSit = () => {
   return (
-     <>
-     <HeroSection
-        title="SUSCOM INFORMATION TECHNOLOGY"
-        link="https://suscominfotech.in/"
+    <>
+      {/* ================= PAGE CONTENT ================= */}
+      <HeroSection
+        title="SUSCOM Information Technology"
+        subtitle="IT Services • Web Devlopment • Digital Transformation"
+        link={false}
       />
     </>
   );

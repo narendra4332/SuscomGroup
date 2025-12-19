@@ -1,6 +1,6 @@
 import "./Pioneers.css";
 import chairmanImg from "./Images/chairman.jpg";
-import mdImg from "./Images/cmdsir.png";
+import mdImg from "./Images/cmdSir.png";
 import { FaUserTie } from "react-icons/fa";
 
 function Pioneers() {

@@ -2,7 +2,6 @@ import { Routes, Route } from "react-router-dom";
 import Header from "./components/Header";
 import Home from "./pages/Home";
 import About from "./pages/About";
-import Footer from "./components/footer";
 import Topbar from "./components/Topbar";
 import Contact from "./pages/Contact";
 import Sepl from "./pages/Sepl";
@@ -20,6 +19,8 @@ import SuscomAcademy from "./pages/SuscomAcademy";
 
 import "./index.css";
 import "./App.css";
+import Footer from "./components/Footer";
+import ScrollToTop from "./components/ScrollToTop";
 
 
 function App() {
@@ -27,6 +28,7 @@ function App() {
     <>
     <Topbar/>
       <Header />
+      <ScrollToTop/>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
@@ -40,10 +42,8 @@ function App() {
         <Route path="/SuscomAcademy" element={<SuscomAcademy/>} />
         <Route path="/Sits" element={<Sits/>} />
         <Route path="/SuscomFoundation" element={<SuscomFoundation/>} />
-        
-
       </Routes>
-      <Footer />
+      <Footer/>
     </>
   );
 }

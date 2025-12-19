@@ -3,10 +3,12 @@ import HeroSection from "../../components/HeroSection";
 
 const HeroSuscomAcademy = () => {
   return (
-     <>
-     <HeroSection
-        title="SUSCOM ACADEMY"
-        link="/contact"
+    <>
+      {/* ================= PAGE CONTENT ================= */}
+      <HeroSection
+        title="SUSCOM Academy"
+        subtitle="Skill Development • Technical Training • Professional Education"
+        link={false}
       />
     </>
   );

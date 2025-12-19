@@ -2,7 +2,7 @@
 .office-section {
   margin: 60px auto;
   padding: 0 20px;
-  max-width: 1400px;
+  max-width: 1300px;
   font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   color: #1f2937;
 }
@@ -17,7 +17,7 @@
 
 .office-country-name {
   margin-bottom: 24px;
-  font-size: 1.1rem;
+  font-size: 1.2rem;
   color: #6b7280;
   text-align: left;
 }
@@ -42,11 +42,12 @@
 
 .office-map {
   width: 100%;
-  background: #eef2f6;
+  padding: 10px;
+  border-radius: 50px;
 }
 
 .office-details {
-  padding: 24px 28px;
+  padding: 20px 25px;
 }
 
 /* ---------- Office Details ---------- */
@@ -58,7 +59,7 @@
 }
 
 .office-address {
-  font-size: 0.95rem;
+  font-size: 0.90rem;
   color: #4b5563;
   margin-bottom: 12px;
   line-height: 1.5;
@@ -69,9 +70,21 @@
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  margin-top: 10px;
-  padding: 10px 0;
+  margin-top: 12px;
+  padding: 14px 12px;
   border-top: 1px solid #e5e7eb;
+  border-left: 4px solid #9cc8ff; /* lighter soft sky blue */
+  border-radius: 14px;
+  background: #f8fafc; /* slightly off-white */
+  transition: 0.25s ease-in-out;
+}
+
+/* Hover Effect */
+.contact-person:hover {
+  background: #eef7ff; /* soft blue tint */
+  border-left-color: #3b82f6; /* brighter accent blue */
+  transform: translateX(4px); /* smooth slide */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* subtle mac-style shadow */
 }
 
 .contact-icon {

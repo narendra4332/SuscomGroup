@@ -1,12 +1,15 @@
 import React from "react";
+import { Helmet } from "react-helmet-async";
 import HeroSection from "../../components/HeroSection";
 
 const HeroInfra = () => {
   return (
-   <>
-     <HeroSection
-        title="SUSCOM INFRA"
-        link="/contact"
+    <>
+      {/* ================= PAGE CONTENT ================= */}
+      <HeroSection
+        title="SUSCOM Infra"
+        subtitle="Infrastructure • Construction • Industrial Development"
+        link={false}
       />
     </>
   );
